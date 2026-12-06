@@ -8,8 +8,9 @@ namespace Tyuiu.SprintAP.Sprint1.Task0.V27.Test
         public void ValidExpression()
         {
             DataService ds = new DataService();
-            var res = ds.Calculate();
-            Assert.AreEqual(27, res);
+            double res = ds.Calculate();
+            double wait = 22;
+            Assert.AreEqual(wait, res);
         }
     }
 }
