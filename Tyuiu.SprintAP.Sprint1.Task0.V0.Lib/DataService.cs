@@ -3,15 +3,15 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using tyuiu.cources.programming.interfaces.Sprint1;
 
 namespace Tyuiu.SprintAP.Sprint1.Task0.V0.Lib
 {
-    public class DataService
+    public class DataService : ISprint1Task0V0
     {
-        public static int Calculate()
+        public double Calculate()
         {
-            int result = 5 * 2 + 4 * 3;
-            return result;
+            return 10 / ( 2 +3 );
         }
     }
 }
