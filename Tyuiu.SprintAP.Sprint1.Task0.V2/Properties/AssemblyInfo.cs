@@ -4,12 +4,12 @@ using System.Runtime.InteropServices;
 
 // As informações gerais sobre um assembly são controladas por
 // conjunto de atributos. Altere estes valores de atributo para modificar as informações
-// associada a um assembly.
-[assembly: AssemblyTitle("Tyuiu.SprintAP.Sprint1.Task0.V0.Lib")]
+// associadas a um assembly.
+[assembly: AssemblyTitle("Tyuiu.SprintAP.Sprint1.Task0.V2")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("Tyuiu.SprintAP.Sprint1.Task0.V0.Lib")]
+[assembly: AssemblyProduct("Tyuiu.SprintAP.Sprint1.Task0.V2")]
 [assembly: AssemblyCopyright("Copyright ©  2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // O GUID a seguir será destinado à ID de typelib se este projeto for exposto para COM
-[assembly: Guid("4f70de19-34ca-4762-86dc-0d3f668bae67")]
+[assembly: Guid("a148f2a6-78c5-4b7b-a4c7-283dd4a625e6")]
 
 // As informações da versão de um assembly consistem nos quatro valores a seguir:
 //
