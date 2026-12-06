@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Tyuiu.SprintAP.Sprint1.Task0.V27.Lib;
+﻿using Tyuiu.SprintAP.Sprint1.Task0.V27.Lib;
 namespace Tyuiu.SprintAP.Sprint1.Task.V27
 {
     class Program
