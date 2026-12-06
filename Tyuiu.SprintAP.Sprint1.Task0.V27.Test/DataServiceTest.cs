@@ -1,7 +1,7 @@
 ﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
 using System;
 
-namespace Tyuiu.SprintAP.Sprint1.Task0.V0.Test
+namespace Tyuiu.SprintAP.Sprint1.Task0.V27.Test
 {
     [TestClass]
     public class DataServiceTest
