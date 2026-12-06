@@ -1,0 +1,17 @@
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System;
+using Tyuiu.SprintAP.Sprint1.Task0.V0.Lib;
+namespace Tyuiu.SprintAP.Sprint1.Task0.V0.Test
+{
+    [TestClass]
+    public class DataServiceTest
+    {
+        [TestMethod]
+        public void CheckCalculateValid()
+        {
+            int res = DataService.Calculate();
+            int wait = 22;
+            Assert.AreEqual(wait, res);
+        }
+    }
+}
