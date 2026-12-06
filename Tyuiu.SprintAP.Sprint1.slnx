@@ -1,9 +1,9 @@
 <Solution>
   <Folder Name="/Task0/">
-    <Project Path="Tyuiu.SprintAP.Sprint1.Task0.V0.Lib/Tyuiu.SprintAP.Sprint1.Task0.V27.Lib.csproj" Id="4f70de19-34ca-4762-86dc-0d3f668bae67" />
-    <Project Path="Tyuiu.SprintAP.Sprint1.Task0.V0.Test/Tyuiu.SprintAP.Sprint1.Task0.V27.Test.csproj" Id="a4b0dfb8-8d42-41e7-b03e-0418c3b675e9">
-      <BuildDependency Project="Tyuiu.SprintAP.Sprint1.Task0.V0/Tyuiu.SprintAP.Sprint1.Task0.V27.csproj" />
+    <Project Path="Tyuiu.SprintAP.Sprint1.Task0.V0.Lib/Tyuiu.SprintAP.Sprint1.Task0.V26.Lib.csproj" Id="4f70de19-34ca-4762-86dc-0d3f668bae67" />
+    <Project Path="Tyuiu.SprintAP.Sprint1.Task0.V0.Test/Tyuiu.SprintAP.Sprint1.Task0.V26.Test.csproj" Id="a4b0dfb8-8d42-41e7-b03e-0418c3b675e9">
+      <BuildDependency Project="Tyuiu.SprintAP.Sprint1.Task0.V0/Tyuiu.SprintAP.Sprint1.Task0.V26.csproj" />
     </Project>
-    <Project Path="Tyuiu.SprintAP.Sprint1.Task0.V0/Tyuiu.SprintAP.Sprint1.Task0.V27.csproj" Id="f015c92b-2b84-46b3-aa84-87b853b92b4c" />
+    <Project Path="Tyuiu.SprintAP.Sprint1.Task0.V0/Tyuiu.SprintAP.Sprint1.Task0.V26.csproj" Id="f015c92b-2b84-46b3-aa84-87b853b92b4c" />
   </Folder>
 </Solution>
