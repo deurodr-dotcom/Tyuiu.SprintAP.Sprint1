@@ -6,7 +6,7 @@ namespace Tyuiu.SprintAP.Sprint1.Task0.V27.Lib
     {
         public double Calculate()
         {
-            return ((5 * 3) + (4 * 3));
+            return ((5 * 2) + (4 * 3));
         }
     }
 }
