@@ -1,5 +1,5 @@
 ﻿using Tyuiu.SprintAP.Sprint1.Task0.V27.Lib;
-namespace Tyuiu.SprintAP.Sprint1.Task.V27
+namespace Tyuiu.SprintAP.Sprint1.Task0.V27
 {
     class Program
     {
