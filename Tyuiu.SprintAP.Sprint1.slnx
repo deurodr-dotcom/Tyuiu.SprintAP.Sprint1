@@ -4,4 +4,9 @@
     <Project Path="Tyuiu.SprintAP.Sprint1.Task0.V27.Test/Tyuiu.SprintAP.Sprint1.Task0.V27.Test.csproj" Id="9a4bd196-edfb-44f0-bbeb-0679e6fc160c" />
     <Project Path="Tyuiu.SprintAP.Sprint1.Task0.V27/Tyuiu.SprintAP.Sprint1.Task0.V27.csproj" Id="0b64ddde-db41-4b4a-ad9c-d19c84bebb40" />
   </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.SprintAP.Sprint1.Task1.V5.Lib/Tyuiu.SprintAP.Sprint1.Task1.V5.Lib.csproj" Id="eecd5764-4a36-433b-a14d-f70d444e8ee6" />
+    <Project Path="Tyuiu.SprintAP.Sprint1.Task1.V5.Test/Tyuiu.SprintAP.Sprint1.Task1.V5.Test.csproj" Id="49ba5569-84f2-4c9d-b2fd-5b855fbddcb6" />
+    <Project Path="Tyuiu.SprintAP.Sprint1.Task1.V5/Tyuiu.SprintAP.Sprint1.Task1.V5.csproj" Id="3f62333d-34f9-4860-83ea-9dcec9437cb1" />
+  </Folder>
 </Solution>
