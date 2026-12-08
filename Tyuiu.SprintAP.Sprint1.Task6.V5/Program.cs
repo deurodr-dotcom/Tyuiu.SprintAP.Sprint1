@@ -25,7 +25,7 @@ namespace Tyuiu.SprintAP.Sprint1.Task6.V5
             Console.WriteLine("***************************************************************************");
 
             Console.Write("Введите текст: ");
-            string value = Console.ReadLine();
+            string value = Console.ReadLine() ?? string.Empty;
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
